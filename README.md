@@ -13,11 +13,15 @@ things:
 
 ## Contents
 
-- [`AGENTS.md`](AGENTS.md) — the operating loop, conventions, and
-  engineering principles. The brain.
+- [`AGENTS.md`](AGENTS.md) — the operating loop, conventions, guardrails,
+  and engineering principles. The brain.
 - [`LESSONS.md`](LESSONS.md) — cross-project engineering lessons.
 - [`pull_request_template.md`](pull_request_template.md) — the shared PR
   template; GitHub applies it org-wide automatically.
+- [`SECURITY.md`](SECURITY.md) — how to report a vulnerability; also
+  propagates org-wide.
+- [`.github/ISSUE_TEMPLATE/config.yml`](.github/ISSUE_TEMPLATE/config.yml)
+  — routes GitHub issues to Linear, the work tracker.
 
 ## How a project consumes this
 
@@ -34,9 +38,13 @@ wins only for project-specific facts — never for the operating loop.
 
 Edit it here. This repo is the single source of truth for how we work.
 
-## Roadmap
+## Roadmap — the enforcement layer
+
+Deliberately not switched on yet: enforcement gates change how fast work
+moves, so flipping them on is a conscious decision, not a default.
 
 - Reusable CI workflows under `.github/workflows/` that each project calls,
   so the "CI must gate" principle in `AGENTS.md` is enforced, not just
   described.
-- `SECURITY.md` / `CONTRIBUTING.md` — also propagate org-wide if added here.
+- Org rulesets — require a PR and passing checks before merge to `main`,
+  and block force-pushes — applied org-wide from organization settings.

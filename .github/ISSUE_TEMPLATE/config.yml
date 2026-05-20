@@ -1,0 +1,10 @@
+# Karatgurk tracks product work in Linear, not GitHub Issues.
+# This config propagates to every org repo that has no issue config of its own.
+blank_issues_enabled: false
+contact_links:
+  - name: Karatgurk work tracker (Linear)
+    url: https://linear.app/karatgurk
+    about: Bugs, tasks, and product work are tracked in Linear — start there.
+  - name: Report a security vulnerability
+    url: https://github.com/Karatgurk/.github/blob/main/SECURITY.md
+    about: Use private vulnerability reporting — never a public issue.

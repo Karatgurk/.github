@@ -71,6 +71,27 @@ errors. A green build is a real signal, or it is noise.
 - **Capture on discovery** — a bug, idea, or scope creep found mid-work
   becomes a new ticket immediately. Never fixed silently inline, never left
   to memory, never allowed to bloat the current PR.
+- **Decision records** — a significant or hard-to-reverse decision gets a
+  short written record (an ADR / decision doc in the repo), so the *why*
+  survives the people and agents who made it.
+
+## Guardrails
+
+Hard lines. They hold even under time pressure — the cost of crossing one
+far exceeds the cost of pausing.
+
+- **Never bypass a safety mechanism without an explicit instruction** — no
+  `--no-verify`, no `--no-gpg-sign` / `-c commit.gpgsign=false`, no
+  `[skip ci]` on anything that is not docs-only. If a hook or gate fails,
+  fix the cause.
+- **Confirm before destructive or irreversible actions** — force-push,
+  history rewrite, branch or file deletion, dropping data. Proceed only if
+  the instruction already authorized that specific action.
+- **Verify before you claim.** Report what you actually did, confirmed by
+  checking — never state an action as done that you did not run, or a step
+  as passed that you did not verify.
+- **Check, don't assert.** When a claim is externally checkable — the docs,
+  an API, the code — check it before stating it as fact.
 
 ## Definition of done
 
