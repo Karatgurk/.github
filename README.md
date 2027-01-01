@@ -21,7 +21,8 @@ things:
 - [`SECURITY.md`](SECURITY.md) — how to report a vulnerability; also
   propagates org-wide.
 - [`.github/ISSUE_TEMPLATE/config.yml`](.github/ISSUE_TEMPLATE/config.yml)
-  — routes GitHub issues to Linear, the work tracker.
+  — keeps GitHub issues open for product work and routes security reports
+  to private reporting.
 
 ## How a project consumes this
 

@@ -4,8 +4,8 @@
 
 ## Linked issue
 
-<!-- e.g. Closes YEW-123 — so the tracker auto-transitions the issue. -->
-Closes <ISSUE-ID>
+<!-- e.g. Closes #123 — so GitHub closes the issue when this merges. -->
+Closes #<NUMBER>
 
 ## Test plan
 
